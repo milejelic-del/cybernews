@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-30T02:30:08.515732+00:00",
+ "generated_at": "2026-11-30T13:03:33.798190+00:00",
  "sources": [
   {
    "name": "BleepingComputer",
@@ -217,19 +217,15 @@
   },
   {
    "name": "BankInfoSecurity",
-   "ok": false,
-   "items": 0,
-   "used_url": null,
-   "via": null,
-   "ua": null,
+   "ok": true,
+   "items": 12,
+   "used_url": "https://www.bankinfosecurity.com/rssFeeds.php?type=main",
+   "via": "declared",
+   "ua": "identified",
    "attempts": [
     {
      "url": "https://www.bankinfosecurity.com/rssFeeds.php?type=main",
-     "result": "HTTP 429 (feedparser); HTTP 429 (identified); HTTP 403 (browser)"
-    },
-    {
-     "url": "https://www.bankinfosecurity.com/",
-     "result": "trazenje feed-a: HTTP 403"
+     "result": "OK 20 stavki (UA: identified) [pre toga: HTTP 429 (feedparser)]"
     }
    ],
    "tab": "cyber"
@@ -312,7 +308,7 @@
   {
    "name": "Variety",
    "ok": true,
-   "items": 6,
+   "items": 10,
    "used_url": "https://variety.com/feed/",
    "via": "declared",
    "ua": "feedparser",
@@ -327,7 +323,7 @@
   {
    "name": "The Hollywood Reporter",
    "ok": true,
-   "items": 6,
+   "items": 4,
    "used_url": "https://www.hollywoodreporter.com/feed/",
    "via": "declared",
    "ua": "feedparser",
@@ -433,17 +429,13 @@
    "name": "TVLine",
    "ok": true,
    "items": 12,
-   "used_url": "https://news.google.com/rss/search?q=site:tvline.com+when:14d&hl=en-US&gl=US&ceid=US:en",
+   "used_url": "https://tvline.com/feed/",
    "via": "declared",
    "ua": "feedparser",
    "attempts": [
     {
      "url": "https://tvline.com/feed/",
-     "result": "feed je prazan ili neprepoznat (feedparser)"
-    },
-    {
-     "url": "https://news.google.com/rss/search?q=site:tvline.com+when:14d&hl=en-US&gl=US&ceid=US:en",
-     "result": "OK 100 stavki (UA: feedparser)"
+     "result": "OK 20 stavki (UA: feedparser)"
     }
    ],
    "tab": "entertainment"
@@ -465,8 +457,8 @@
   },
   {
    "name": "Den of Geek",
-   "ok": true,
-   "items": 2,
+   "ok": false,
+   "items": 0,
    "used_url": "https://www.denofgeek.com/feed/",
    "via": "declared",
    "ua": "feedparser",
@@ -775,7 +767,7 @@
    "attempts": [
     {
      "url": "https://huggingface.co/blog/feed.xml",
-     "result": "OK 919 stavki (UA: feedparser)"
+     "result": "OK 920 stavki (UA: feedparser)"
     }
    ],
    "tab": "ai"
@@ -923,7 +915,7 @@
     },
     {
      "url": "https://news.google.com/rss/search?q=site:artificialintelligence-news.com+when:14d&hl=en-US&gl=US&ceid=US:en",
-     "result": "OK 22 stavki (UA: feedparser)"
+     "result": "OK 23 stavki (UA: feedparser)"
     }
    ],
    "tab": "ai"
@@ -1021,7 +1013,7 @@
   {
    "name": "NME",
    "ok": true,
-   "items": 6,
+   "items": 5,
    "used_url": "https://www.nme.com/feed",
    "via": "declared",
    "ua": "feedparser",
@@ -1051,7 +1043,7 @@
   {
    "name": "Consequence",
    "ok": true,
-   "items": 5,
+   "items": 4,
    "used_url": "https://consequence.net/feed/",
    "via": "declared",
    "ua": "feedparser",
@@ -1279,7 +1271,7 @@
    "items": 12,
    "used_url": "https://news.google.com/rss/search?q=site:espn.com+when:14d&hl=en-US&gl=US&ceid=US:en",
    "via": "declared",
-   "ua": "identified",
+   "ua": "feedparser",
    "attempts": [
     {
      "url": "https://www.espn.com/espn/rss/news",
@@ -1291,7 +1283,7 @@
     },
     {
      "url": "https://news.google.com/rss/search?q=site:espn.com+when:14d&hl=en-US&gl=US&ceid=US:en",
-     "result": "OK 100 stavki (UA: identified) [pre toga: HTTP 429 (feedparser)]"
+     "result": "OK 100 stavki (UA: feedparser)"
     }
    ],
    "tab": "sports"
@@ -1306,7 +1298,7 @@
    "attempts": [
     {
      "url": "https://feeds.bbci.co.uk/sport/rss.xml",
-     "result": "OK 69 stavki (UA: feedparser)"
+     "result": "OK 71 stavki (UA: feedparser)"
     }
    ],
    "tab": "sports"
@@ -1336,7 +1328,7 @@
    "attempts": [
     {
      "url": "https://www.theguardian.com/sport/rss",
-     "result": "OK 27 stavki (UA: feedparser)"
+     "result": "OK 28 stavki (UA: feedparser)"
     }
    ],
    "tab": "sports"
@@ -1374,14 +1366,14 @@
   {
    "name": "Fox Sports",
    "ok": true,
-   "items": 11,
+   "items": 12,
    "used_url": "https://api.foxsports.com/v2/content/optimized-rss?partnerKey=MB0Wehpmuj2lUhuRhQaafhBjAJqaPU244mlTDK1i&size=30",
    "via": "declared",
    "ua": "feedparser",
    "attempts": [
     {
      "url": "https://api.foxsports.com/v2/content/optimized-rss?partnerKey=MB0Wehpmuj2lUhuRhQaafhBjAJqaPU244mlTDK1i&size=30",
-     "result": "OK 11 stavki (UA: feedparser)"
+     "result": "OK 15 stavki (UA: feedparser)"
     }
    ],
    "tab": "sports"
@@ -1415,7 +1407,7 @@
     },
     {
      "url": "https://www.si.com/feed",
-     "result": "OK 90 stavki (UA: feedparser)"
+     "result": "OK 79 stavki (UA: feedparser)"
     }
    ],
    "tab": "sports"
