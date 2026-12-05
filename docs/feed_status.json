@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-05T02:18:28.513623+00:00",
+ "generated_at": "2026-12-05T11:35:33.388943+00:00",
  "sources": [
   {
    "name": "BleepingComputer",
@@ -277,15 +277,19 @@
   },
   {
    "name": "Ars Technica Security",
-   "ok": true,
-   "items": 12,
-   "used_url": "https://arstechnica.com/security/feed/",
-   "via": "declared",
-   "ua": "feedparser",
+   "ok": false,
+   "items": 0,
+   "used_url": null,
+   "via": null,
+   "ua": null,
    "attempts": [
     {
      "url": "https://arstechnica.com/security/feed/",
-     "result": "OK 20 stavki (UA: feedparser)"
+     "result": "HTTP 503 (feedparser)"
+    },
+    {
+     "url": "https://arstechnica.com/security/",
+     "result": "trazenje feed-a: HTTP 503"
     }
    ],
    "tab": "cyber"
@@ -308,7 +312,7 @@
   {
    "name": "Variety",
    "ok": true,
-   "items": 4,
+   "items": 3,
    "used_url": "https://variety.com/feed/",
    "via": "declared",
    "ua": "feedparser",
@@ -323,7 +327,7 @@
   {
    "name": "The Hollywood Reporter",
    "ok": true,
-   "items": 8,
+   "items": 7,
    "used_url": "https://www.hollywoodreporter.com/feed/",
    "via": "declared",
    "ua": "feedparser",
@@ -405,7 +409,7 @@
    "attempts": [
     {
      "url": "https://rss.onebauer.media/api/feed-aggregator?hostname=https://www.empireonline.com",
-     "result": "OK 107 stavki (UA: feedparser)"
+     "result": "OK 106 stavki (UA: feedparser)"
     }
    ],
    "tab": "entertainment"
@@ -555,7 +559,7 @@
    "attempts": [
     {
      "url": "https://www.avclub.com/rss",
-     "result": "OK 58 stavki (UA: feedparser)"
+     "result": "OK 59 stavki (UA: feedparser)"
     }
    ],
    "tab": "entertainment"
@@ -684,15 +688,19 @@
   },
   {
    "name": "Ars Technica AI",
-   "ok": true,
-   "items": 12,
-   "used_url": "https://arstechnica.com/ai/feed/",
-   "via": "declared",
-   "ua": "feedparser",
+   "ok": false,
+   "items": 0,
+   "used_url": null,
+   "via": null,
+   "ua": null,
    "attempts": [
     {
      "url": "https://arstechnica.com/ai/feed/",
-     "result": "OK 20 stavki (UA: feedparser)"
+     "result": "HTTP 503 (feedparser)"
+    },
+    {
+     "url": "https://arstechnica.com/ai/",
+     "result": "trazenje feed-a: HTTP 503"
     }
    ],
    "tab": "ai"
@@ -775,7 +783,7 @@
   {
    "name": "The Batch",
    "ok": true,
-   "items": 2,
+   "items": 3,
    "used_url": "https://news.google.com/rss/search?q=site:deeplearning.ai/the-batch+when:14d&hl=en-US&gl=US&ceid=US:en",
    "via": "declared",
    "ua": "feedparser",
@@ -790,7 +798,7 @@
     },
     {
      "url": "https://news.google.com/rss/search?q=site:deeplearning.ai/the-batch+when:14d&hl=en-US&gl=US&ceid=US:en",
-     "result": "OK 2 stavki (UA: feedparser)"
+     "result": "OK 3 stavki (UA: feedparser)"
     }
    ],
    "tab": "ai"
@@ -1043,7 +1051,7 @@
   {
    "name": "Consequence",
    "ok": true,
-   "items": 11,
+   "items": 12,
    "used_url": "https://consequence.net/feed/",
    "via": "declared",
    "ua": "feedparser",
@@ -1328,7 +1336,7 @@
    "attempts": [
     {
      "url": "https://www.theguardian.com/sport/rss",
-     "result": "OK 25 stavki (UA: feedparser)"
+     "result": "OK 24 stavki (UA: feedparser)"
     }
    ],
    "tab": "sports"
@@ -1373,7 +1381,7 @@
    "attempts": [
     {
      "url": "https://api.foxsports.com/v2/content/optimized-rss?partnerKey=MB0Wehpmuj2lUhuRhQaafhBjAJqaPU244mlTDK1i&size=30",
-     "result": "OK 17 stavki (UA: feedparser)"
+     "result": "OK 12 stavki (UA: feedparser)"
     }
    ],
    "tab": "sports"
@@ -1407,7 +1415,7 @@
     },
     {
      "url": "https://www.si.com/feed",
-     "result": "OK 80 stavki (UA: feedparser)"
+     "result": "OK 82 stavki (UA: feedparser)"
     }
    ],
    "tab": "sports"
