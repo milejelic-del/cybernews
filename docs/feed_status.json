@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-07T11:05:59.200604+00:00",
+ "generated_at": "2026-12-08T01:28:31.068811+00:00",
  "sources": [
   {
    "name": "BleepingComputer",
@@ -150,7 +150,7 @@
     },
     {
      "url": "https://www.scworld.com/feed/topic/threat-management",
-     "result": "OK 68 stavki (UA: feedparser)"
+     "result": "OK 59 stavki (UA: feedparser)"
     }
    ],
    "tab": "cyber"
@@ -308,7 +308,7 @@
   {
    "name": "Variety",
    "ok": true,
-   "items": 10,
+   "items": 4,
    "used_url": "https://variety.com/feed/",
    "via": "declared",
    "ua": "feedparser",
@@ -323,7 +323,7 @@
   {
    "name": "The Hollywood Reporter",
    "ok": true,
-   "items": 9,
+   "items": 7,
    "used_url": "https://www.hollywoodreporter.com/feed/",
    "via": "declared",
    "ua": "feedparser",
@@ -405,7 +405,7 @@
    "attempts": [
     {
      "url": "https://rss.onebauer.media/api/feed-aggregator?hostname=https://www.empireonline.com",
-     "result": "OK 95 stavki (UA: feedparser)"
+     "result": "OK 97 stavki (UA: feedparser)"
     }
    ],
    "tab": "entertainment"
@@ -771,7 +771,7 @@
    "attempts": [
     {
      "url": "https://huggingface.co/blog/feed.xml",
-     "result": "OK 928 stavki (UA: feedparser)"
+     "result": "OK 929 stavki (UA: feedparser)"
     }
    ],
    "tab": "ai"
@@ -862,7 +862,7 @@
   {
    "name": "Stanford HAI News",
    "ok": true,
-   "items": 11,
+   "items": 12,
    "used_url": "https://news.google.com/rss/search?q=site:hai.stanford.edu/news+when:14d&hl=en-US&gl=US&ceid=US:en",
    "via": "declared",
    "ua": "feedparser",
@@ -885,7 +885,7 @@
     },
     {
      "url": "https://news.google.com/rss/search?q=site:hai.stanford.edu/news+when:14d&hl=en-US&gl=US&ceid=US:en",
-     "result": "OK 11 stavki (UA: feedparser)"
+     "result": "OK 14 stavki (UA: feedparser)"
     }
    ],
    "tab": "ai"
@@ -915,11 +915,11 @@
    "attempts": [
     {
      "url": "https://www.artificialintelligence-news.com/feed/",
-     "result": "odgovor je HTML, nije feed (feedparser); odgovor je HTML, nije feed (identified); odgovor je HTML, nije feed (browser)"
+     "result": "HTTP 403 (feedparser); odgovor je HTML, nije feed (identified); RemoteDisconnected: Remote end closed connection without response (browser)"
     },
     {
      "url": "https://news.google.com/rss/search?q=site:artificialintelligence-news.com+when:14d&hl=en-US&gl=US&ceid=US:en",
-     "result": "OK 20 stavki (UA: feedparser)"
+     "result": "OK 21 stavki (UA: feedparser)"
     }
    ],
    "tab": "ai"
@@ -1017,7 +1017,7 @@
   {
    "name": "NME",
    "ok": true,
-   "items": 3,
+   "items": 5,
    "used_url": "https://www.nme.com/feed",
    "via": "declared",
    "ua": "feedparser",
@@ -1047,7 +1047,7 @@
   {
    "name": "Consequence",
    "ok": true,
-   "items": 11,
+   "items": 12,
    "used_url": "https://consequence.net/feed/",
    "via": "declared",
    "ua": "feedparser",
@@ -1302,7 +1302,7 @@
    "attempts": [
     {
      "url": "https://feeds.bbci.co.uk/sport/rss.xml",
-     "result": "OK 64 stavki (UA: feedparser)"
+     "result": "OK 65 stavki (UA: feedparser)"
     }
    ],
    "tab": "sports"
@@ -1332,7 +1332,7 @@
    "attempts": [
     {
      "url": "https://www.theguardian.com/sport/rss",
-     "result": "OK 24 stavki (UA: feedparser)"
+     "result": "OK 26 stavki (UA: feedparser)"
     }
    ],
    "tab": "sports"
@@ -1377,7 +1377,7 @@
    "attempts": [
     {
      "url": "https://api.foxsports.com/v2/content/optimized-rss?partnerKey=MB0Wehpmuj2lUhuRhQaafhBjAJqaPU244mlTDK1i&size=30",
-     "result": "OK 13 stavki (UA: feedparser)"
+     "result": "OK 22 stavki (UA: feedparser)"
     }
    ],
    "tab": "sports"
@@ -1411,7 +1411,7 @@
     },
     {
      "url": "https://www.si.com/feed",
-     "result": "OK 85 stavki (UA: feedparser)"
+     "result": "OK 84 stavki (UA: feedparser)"
     }
    ],
    "tab": "sports"
@@ -1426,7 +1426,7 @@
    "attempts": [
     {
      "url": "https://www.marca.com/en/rss/googlenews/portada.xml",
-     "result": "OK 35 stavki (UA: feedparser)"
+     "result": "OK 34 stavki (UA: feedparser)"
     }
    ],
    "tab": "sports"
