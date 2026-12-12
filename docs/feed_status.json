@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-12T02:14:08.543672+00:00",
+ "generated_at": "2026-12-12T17:49:31.331494+00:00",
  "sources": [
   {
    "name": "BleepingComputer",
@@ -150,7 +150,7 @@
     },
     {
      "url": "https://www.scworld.com/feed/topic/threat-management",
-     "result": "OK 81 stavki (UA: feedparser)"
+     "result": "OK 80 stavki (UA: feedparser)"
     }
    ],
    "tab": "cyber"
@@ -308,7 +308,7 @@
   {
    "name": "Variety",
    "ok": true,
-   "items": 7,
+   "items": 8,
    "used_url": "https://variety.com/feed/",
    "via": "declared",
    "ua": "feedparser",
@@ -323,7 +323,7 @@
   {
    "name": "The Hollywood Reporter",
    "ok": true,
-   "items": 5,
+   "items": 8,
    "used_url": "https://www.hollywoodreporter.com/feed/",
    "via": "declared",
    "ua": "feedparser",
@@ -405,7 +405,7 @@
    "attempts": [
     {
      "url": "https://rss.onebauer.media/api/feed-aggregator?hostname=https://www.empireonline.com",
-     "result": "OK 120 stavki (UA: feedparser)"
+     "result": "OK 116 stavki (UA: feedparser)"
     }
    ],
    "tab": "entertainment"
@@ -555,7 +555,7 @@
    "attempts": [
     {
      "url": "https://www.avclub.com/rss",
-     "result": "OK 55 stavki (UA: feedparser)"
+     "result": "OK 56 stavki (UA: feedparser)"
     }
    ],
    "tab": "entertainment"
@@ -775,7 +775,7 @@
   {
    "name": "The Batch",
    "ok": true,
-   "items": 1,
+   "items": 2,
    "used_url": "https://news.google.com/rss/search?q=site:deeplearning.ai/the-batch+when:14d&hl=en-US&gl=US&ceid=US:en",
    "via": "declared",
    "ua": "feedparser",
@@ -790,7 +790,7 @@
     },
     {
      "url": "https://news.google.com/rss/search?q=site:deeplearning.ai/the-batch+when:14d&hl=en-US&gl=US&ceid=US:en",
-     "result": "OK 1 stavki (UA: feedparser)"
+     "result": "OK 2 stavki (UA: feedparser)"
     }
    ],
    "tab": "ai"
@@ -858,7 +858,7 @@
   {
    "name": "Stanford HAI News",
    "ok": true,
-   "items": 11,
+   "items": 9,
    "used_url": "https://news.google.com/rss/search?q=site:hai.stanford.edu/news+when:14d&hl=en-US&gl=US&ceid=US:en",
    "via": "declared",
    "ua": "feedparser",
@@ -881,7 +881,7 @@
     },
     {
      "url": "https://news.google.com/rss/search?q=site:hai.stanford.edu/news+when:14d&hl=en-US&gl=US&ceid=US:en",
-     "result": "OK 11 stavki (UA: feedparser)"
+     "result": "OK 9 stavki (UA: feedparser)"
     }
    ],
    "tab": "ai"
@@ -1013,7 +1013,7 @@
   {
    "name": "NME",
    "ok": true,
-   "items": 5,
+   "items": 6,
    "used_url": "https://www.nme.com/feed",
    "via": "declared",
    "ua": "feedparser",
@@ -1043,7 +1043,7 @@
   {
    "name": "Consequence",
    "ok": true,
-   "items": 12,
+   "items": 10,
    "used_url": "https://consequence.net/feed/",
    "via": "declared",
    "ua": "feedparser",
@@ -1298,7 +1298,7 @@
    "attempts": [
     {
      "url": "https://feeds.bbci.co.uk/sport/rss.xml",
-     "result": "OK 67 stavki (UA: feedparser)"
+     "result": "OK 52 stavki (UA: feedparser)"
     }
    ],
    "tab": "sports"
@@ -1373,7 +1373,7 @@
    "attempts": [
     {
      "url": "https://api.foxsports.com/v2/content/optimized-rss?partnerKey=MB0Wehpmuj2lUhuRhQaafhBjAJqaPU244mlTDK1i&size=30",
-     "result": "OK 23 stavki (UA: feedparser)"
+     "result": "OK 20 stavki (UA: feedparser)"
     }
    ],
    "tab": "sports"
@@ -1407,7 +1407,7 @@
     },
     {
      "url": "https://www.si.com/feed",
-     "result": "OK 83 stavki (UA: feedparser)"
+     "result": "OK 87 stavki (UA: feedparser)"
     }
    ],
    "tab": "sports"
