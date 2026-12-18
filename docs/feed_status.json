@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-18T19:32:53.674024+00:00",
+ "generated_at": "2026-12-18T23:25:48.547401+00:00",
  "sources": [
   {
    "name": "BleepingComputer",
@@ -232,11 +232,11 @@
   },
   {
    "name": "Cybernews",
-   "ok": true,
-   "items": 12,
-   "used_url": "https://news.google.com/rss/search?q=site:cybernews.com+when:14d&hl=en-US&gl=US&ceid=US:en",
-   "via": "declared",
-   "ua": "feedparser",
+   "ok": false,
+   "items": 0,
+   "used_url": null,
+   "via": null,
+   "ua": null,
    "attempts": [
     {
      "url": "https://cybernews.com/feed/",
@@ -248,7 +248,11 @@
     },
     {
      "url": "https://news.google.com/rss/search?q=site:cybernews.com+when:14d&hl=en-US&gl=US&ceid=US:en",
-     "result": "OK 100 stavki (UA: feedparser)"
+     "result": "HTTP 503 (feedparser)"
+    },
+    {
+     "url": "https://cybernews.com/security/",
+     "result": "trazenje feed-a: HTTP 403"
     }
    ],
    "tab": "cyber"
@@ -316,7 +320,7 @@
   {
    "name": "Variety",
    "ok": true,
-   "items": 9,
+   "items": 6,
    "used_url": "https://variety.com/feed/",
    "via": "declared",
    "ua": "feedparser",
@@ -331,7 +335,7 @@
   {
    "name": "The Hollywood Reporter",
    "ok": true,
-   "items": 5,
+   "items": 4,
    "used_url": "https://www.hollywoodreporter.com/feed/",
    "via": "declared",
    "ua": "feedparser",
@@ -413,7 +417,7 @@
    "attempts": [
     {
      "url": "https://rss.onebauer.media/api/feed-aggregator?hostname=https://www.empireonline.com",
-     "result": "OK 113 stavki (UA: feedparser)"
+     "result": "OK 114 stavki (UA: feedparser)"
     }
    ],
    "tab": "entertainment"
@@ -466,7 +470,7 @@
   {
    "name": "Den of Geek",
    "ok": true,
-   "items": 4,
+   "items": 5,
    "used_url": "https://www.denofgeek.com/feed/",
    "via": "declared",
    "ua": "feedparser",
@@ -563,7 +567,7 @@
    "attempts": [
     {
      "url": "https://www.avclub.com/rss",
-     "result": "OK 55 stavki (UA: feedparser)"
+     "result": "OK 54 stavki (UA: feedparser)"
     }
    ],
    "tab": "entertainment"
@@ -730,7 +734,7 @@
    "attempts": [
     {
      "url": "https://openai.com/news/rss.xml",
-     "result": "OK 1477 stavki (UA: feedparser)"
+     "result": "OK 1479 stavki (UA: feedparser)"
     }
    ],
    "tab": "ai"
@@ -753,18 +757,14 @@
   {
    "name": "Google DeepMind Blog",
    "ok": true,
-   "items": 2,
-   "used_url": "https://news.google.com/rss/search?q=site:deepmind.google/blog+when:14d&hl=en-US&gl=US&ceid=US:en",
+   "items": 12,
+   "used_url": "https://deepmind.google/blog/rss.xml",
    "via": "declared",
    "ua": "feedparser",
    "attempts": [
     {
      "url": "https://deepmind.google/blog/rss.xml",
-     "result": "feed je prazan ili neprepoznat (feedparser)"
-    },
-    {
-     "url": "https://news.google.com/rss/search?q=site:deepmind.google/blog+when:14d&hl=en-US&gl=US&ceid=US:en",
-     "result": "OK 2 stavki (UA: feedparser)"
+     "result": "OK 100 stavki (UA: feedparser)"
     }
    ],
    "tab": "ai"
@@ -786,23 +786,31 @@
   },
   {
    "name": "The Batch",
-   "ok": true,
-   "items": 2,
-   "used_url": "https://news.google.com/rss/search?q=site:deeplearning.ai/the-batch+when:14d&hl=en-US&gl=US&ceid=US:en",
-   "via": "declared",
-   "ua": "feedparser",
+   "ok": false,
+   "items": 0,
+   "used_url": null,
+   "via": null,
+   "ua": null,
    "attempts": [
     {
      "url": "https://www.deeplearning.ai/the-batch/feed/",
-     "result": "HTTP 403 (feedparser); HTTP 403 (identified); HTTP 403 (browser)"
+     "result": "HTTP 404 (feedparser)"
     },
     {
      "url": "https://www.deeplearning.ai/feed/",
-     "result": "HTTP 403 (feedparser); HTTP 403 (identified); HTTP 403 (browser)"
+     "result": "HTTP 404 (feedparser)"
     },
     {
      "url": "https://news.google.com/rss/search?q=site:deeplearning.ai/the-batch+when:14d&hl=en-US&gl=US&ceid=US:en",
-     "result": "OK 2 stavki (UA: feedparser)"
+     "result": "HTTP 503 (feedparser)"
+    },
+    {
+     "url": "https://news.google.com/rss/search?q=site:deeplearning.ai+when:14d&hl=en-US&gl=US&ceid=US:en",
+     "result": "HTTP 503 (feedparser)"
+    },
+    {
+     "url": "https://www.deeplearning.ai/the-batch/",
+     "result": "trazenje feed-a: nista pronadjeno"
     }
    ],
    "tab": "ai"
@@ -869,11 +877,11 @@
   },
   {
    "name": "Stanford HAI News",
-   "ok": true,
-   "items": 12,
-   "used_url": "https://news.google.com/rss/search?q=site:hai.stanford.edu/news+when:14d&hl=en-US&gl=US&ceid=US:en",
-   "via": "declared",
-   "ua": "feedparser",
+   "ok": false,
+   "items": 0,
+   "used_url": null,
+   "via": null,
+   "ua": null,
    "attempts": [
     {
      "url": "https://hai.stanford.edu/news/feed",
@@ -893,7 +901,11 @@
     },
     {
      "url": "https://news.google.com/rss/search?q=site:hai.stanford.edu/news+when:14d&hl=en-US&gl=US&ceid=US:en",
-     "result": "OK 38 stavki (UA: feedparser)"
+     "result": "HTTP 503 (feedparser)"
+    },
+    {
+     "url": "https://hai.stanford.edu/news",
+     "result": "trazenje feed-a: nista pronadjeno"
     }
    ],
    "tab": "ai"
@@ -915,19 +927,51 @@
   },
   {
    "name": "Artificial Intelligence News",
-   "ok": true,
-   "items": 12,
-   "used_url": "https://news.google.com/rss/search?q=site:artificialintelligence-news.com+when:14d&hl=en-US&gl=US&ceid=US:en",
-   "via": "declared",
-   "ua": "feedparser",
+   "ok": false,
+   "items": 0,
+   "used_url": null,
+   "via": null,
+   "ua": null,
    "attempts": [
     {
      "url": "https://www.artificialintelligence-news.com/feed/",
-     "result": "HTTP 403 (feedparser); odgovor je HTML, nije feed (identified); RemoteDisconnected: Remote end closed connection without response (browser)"
+     "result": "odgovor je HTML, nije feed (feedparser); odgovor je HTML, nije feed (identified); odgovor je HTML, nije feed (browser)"
     },
     {
      "url": "https://news.google.com/rss/search?q=site:artificialintelligence-news.com+when:14d&hl=en-US&gl=US&ceid=US:en",
-     "result": "OK 28 stavki (UA: feedparser)"
+     "result": "HTTP 503 (feedparser)"
+    },
+    {
+     "url": "https://www.artificialintelligence-news.com/",
+     "result": "trazenje feed-a: nista pronadjeno"
+    },
+    {
+     "url": "https://www.artificialintelligence-news.com/feed",
+     "result": "odgovor je HTML, nije feed (feedparser); odgovor je HTML, nije feed (identified); odgovor je HTML, nije feed (browser)"
+    },
+    {
+     "url": "https://www.artificialintelligence-news.com/rss.xml",
+     "result": "odgovor je HTML, nije feed (feedparser); odgovor je HTML, nije feed (identified); odgovor je HTML, nije feed (browser)"
+    },
+    {
+     "url": "https://www.artificialintelligence-news.com/rss/",
+     "result": "odgovor je HTML, nije feed (feedparser); odgovor je HTML, nije feed (identified); odgovor je HTML, nije feed (browser)"
+    },
+    {
+     "url": "https://www.artificialintelligence-news.com/rss",
+     "result": "odgovor je HTML, nije feed (feedparser); odgovor je HTML, nije feed (identified); odgovor je HTML, nije feed (browser)"
+    },
+    {
+     "url": "https://www.artificialintelligence-news.com/atom.xml",
+     "result": "odgovor je HTML, nije feed (feedparser); odgovor je HTML, nije feed (identified); odgovor je HTML, nije feed (browser)"
+    },
+    {
+     "url": "https://www.artificialintelligence-news.com/index.xml",
+     "result": "odgovor je HTML, nije feed (feedparser); odgovor je HTML, nije feed (identified); odgovor je HTML, nije feed (browser)"
+    },
+    {
+     "url": "https://www.artificialintelligence-news.com/feed.xml",
+     "result": "odgovor je HTML, nije feed (feedparser); odgovor je HTML, nije feed (identified); odgovor je HTML, nije feed (browser)"
     }
    ],
    "tab": "ai"
@@ -1055,7 +1099,7 @@
   {
    "name": "Consequence",
    "ok": true,
-   "items": 7,
+   "items": 10,
    "used_url": "https://consequence.net/feed/",
    "via": "declared",
    "ua": "feedparser",
@@ -1174,15 +1218,47 @@
   },
   {
    "name": "Dancing Astronaut",
-   "ok": true,
-   "items": 10,
-   "used_url": "https://dancingastronaut.com/feed/",
-   "via": "declared",
-   "ua": "feedparser",
+   "ok": false,
+   "items": 0,
+   "used_url": null,
+   "via": null,
+   "ua": null,
    "attempts": [
     {
      "url": "https://dancingastronaut.com/feed/",
-     "result": "OK 10 stavki (UA: feedparser)"
+     "result": "HTTP 415 (feedparser)"
+    },
+    {
+     "url": "https://dancingastronaut.com/",
+     "result": "trazenje feed-a: HTTP 415"
+    },
+    {
+     "url": "https://dancingastronaut.com/feed",
+     "result": "HTTP 415 (feedparser)"
+    },
+    {
+     "url": "https://dancingastronaut.com/rss.xml",
+     "result": "HTTP 415 (feedparser)"
+    },
+    {
+     "url": "https://dancingastronaut.com/rss/",
+     "result": "HTTP 415 (feedparser)"
+    },
+    {
+     "url": "https://dancingastronaut.com/rss",
+     "result": "HTTP 415 (feedparser)"
+    },
+    {
+     "url": "https://dancingastronaut.com/atom.xml",
+     "result": "HTTP 415 (feedparser)"
+    },
+    {
+     "url": "https://dancingastronaut.com/index.xml",
+     "result": "HTTP 415 (feedparser)"
+    },
+    {
+     "url": "https://dancingastronaut.com/feed.xml",
+     "result": "HTTP 415 (feedparser)"
     }
    ],
    "tab": "music"
@@ -1234,15 +1310,51 @@
   },
   {
    "name": "Digital Music News",
-   "ok": true,
-   "items": 12,
-   "used_url": "https://www.digitalmusicnews.com/feed/",
-   "via": "declared",
-   "ua": "feedparser",
+   "ok": false,
+   "items": 0,
+   "used_url": null,
+   "via": null,
+   "ua": null,
    "attempts": [
     {
      "url": "https://www.digitalmusicnews.com/feed/",
-     "result": "OK 100 stavki (UA: feedparser)"
+     "result": "odgovor je HTML, nije feed (feedparser); odgovor je HTML, nije feed (identified); odgovor je HTML, nije feed (browser)"
+    },
+    {
+     "url": "https://news.google.com/rss/search?q=site:digitalmusicnews.com+when:14d&hl=en-US&gl=US&ceid=US:en",
+     "result": "HTTP 503 (feedparser)"
+    },
+    {
+     "url": "https://www.digitalmusicnews.com/",
+     "result": "trazenje feed-a: nista pronadjeno"
+    },
+    {
+     "url": "https://www.digitalmusicnews.com/feed",
+     "result": "odgovor je HTML, nije feed (feedparser); odgovor je HTML, nije feed (identified); odgovor je HTML, nije feed (browser)"
+    },
+    {
+     "url": "https://www.digitalmusicnews.com/rss.xml",
+     "result": "odgovor je HTML, nije feed (feedparser); odgovor je HTML, nije feed (identified); odgovor je HTML, nije feed (browser)"
+    },
+    {
+     "url": "https://www.digitalmusicnews.com/rss/",
+     "result": "odgovor je HTML, nije feed (feedparser); odgovor je HTML, nije feed (identified); odgovor je HTML, nije feed (browser)"
+    },
+    {
+     "url": "https://www.digitalmusicnews.com/rss",
+     "result": "odgovor je HTML, nije feed (feedparser); odgovor je HTML, nije feed (identified); odgovor je HTML, nije feed (browser)"
+    },
+    {
+     "url": "https://www.digitalmusicnews.com/atom.xml",
+     "result": "odgovor je HTML, nije feed (feedparser); odgovor je HTML, nije feed (identified); odgovor je HTML, nije feed (browser)"
+    },
+    {
+     "url": "https://www.digitalmusicnews.com/index.xml",
+     "result": "odgovor je HTML, nije feed (feedparser); odgovor je HTML, nije feed (identified); odgovor je HTML, nije feed (browser)"
+    },
+    {
+     "url": "https://www.digitalmusicnews.com/feed.xml",
+     "result": "odgovor je HTML, nije feed (feedparser); odgovor je HTML, nije feed (identified); odgovor je HTML, nije feed (browser)"
     }
    ],
    "tab": "music"
@@ -1281,21 +1393,13 @@
    "name": "ESPN",
    "ok": true,
    "items": 12,
-   "used_url": "https://news.google.com/rss/search?q=site:espn.com+when:14d&hl=en-US&gl=US&ceid=US:en",
+   "used_url": "https://www.espn.com/espn/rss/news",
    "via": "declared",
    "ua": "feedparser",
    "attempts": [
     {
      "url": "https://www.espn.com/espn/rss/news",
-     "result": "feed je prazan ili neprepoznat (feedparser)"
-    },
-    {
-     "url": "https://www.espn.co.uk/espn/rss/news",
-     "result": "feed je prazan ili neprepoznat (feedparser)"
-    },
-    {
-     "url": "https://news.google.com/rss/search?q=site:espn.com+when:14d&hl=en-US&gl=US&ceid=US:en",
-     "result": "OK 100 stavki (UA: feedparser)"
+     "result": "OK 45 stavki (UA: feedparser)"
     }
    ],
    "tab": "sports"
@@ -1310,7 +1414,7 @@
    "attempts": [
     {
      "url": "https://feeds.bbci.co.uk/sport/rss.xml",
-     "result": "OK 60 stavki (UA: feedparser)"
+     "result": "OK 61 stavki (UA: feedparser)"
     }
    ],
    "tab": "sports"
@@ -1340,7 +1444,7 @@
    "attempts": [
     {
      "url": "https://www.theguardian.com/sport/rss",
-     "result": "OK 25 stavki (UA: feedparser)"
+     "result": "OK 27 stavki (UA: feedparser)"
     }
    ],
    "tab": "sports"
@@ -1385,7 +1489,7 @@
    "attempts": [
     {
      "url": "https://api.foxsports.com/v2/content/optimized-rss?partnerKey=MB0Wehpmuj2lUhuRhQaafhBjAJqaPU244mlTDK1i&size=30",
-     "result": "OK 29 stavki (UA: feedparser)"
+     "result": "OK 23 stavki (UA: feedparser)"
     }
    ],
    "tab": "sports"
@@ -1419,7 +1523,7 @@
     },
     {
      "url": "https://www.si.com/feed",
-     "result": "OK 88 stavki (UA: feedparser)"
+     "result": "OK 85 stavki (UA: feedparser)"
     }
    ],
    "tab": "sports"
@@ -1443,13 +1547,17 @@
    "name": "Bleacher Report",
    "ok": true,
    "items": 12,
-   "used_url": "https://news.google.com/rss/search?q=site:bleacherreport.com+when:14d&hl=en-US&gl=US&ceid=US:en",
-   "via": "declared",
+   "used_url": "https://feeds.bleacherreport.com/articles",
+   "via": "discovered",
    "ua": "feedparser",
    "attempts": [
     {
      "url": "https://news.google.com/rss/search?q=site:bleacherreport.com+when:14d&hl=en-US&gl=US&ceid=US:en",
-     "result": "OK 100 stavki (UA: feedparser)"
+     "result": "HTTP 503 (feedparser)"
+    },
+    {
+     "url": "https://feeds.bleacherreport.com/articles",
+     "result": "OK 656 stavki (UA: feedparser)"
     }
    ],
    "tab": "sports"
@@ -1471,11 +1579,11 @@
   },
   {
    "name": "The Independent Sport",
-   "ok": true,
-   "items": 12,
-   "used_url": "https://news.google.com/rss/search?q=site:independent.co.uk/sport+when:14d&hl=en-US&gl=US&ceid=US:en",
-   "via": "declared",
-   "ua": "feedparser",
+   "ok": false,
+   "items": 0,
+   "used_url": null,
+   "via": null,
+   "ua": null,
    "attempts": [
     {
      "url": "https://www.independent.co.uk/sport/rss",
@@ -1487,22 +1595,58 @@
     },
     {
      "url": "https://news.google.com/rss/search?q=site:independent.co.uk/sport+when:14d&hl=en-US&gl=US&ceid=US:en",
-     "result": "OK 100 stavki (UA: feedparser)"
+     "result": "HTTP 503 (feedparser)"
     }
    ],
    "tab": "sports"
   },
   {
    "name": "talkSPORT",
-   "ok": true,
-   "items": 12,
-   "used_url": "https://talksport.com/feed/",
-   "via": "declared",
-   "ua": "identified",
+   "ok": false,
+   "items": 0,
+   "used_url": null,
+   "via": null,
+   "ua": null,
    "attempts": [
     {
      "url": "https://talksport.com/feed/",
-     "result": "OK 100 stavki (UA: identified) [pre toga: odgovor je HTML, nije feed (feedparser)]"
+     "result": "odgovor je HTML, nije feed (feedparser); odgovor je HTML, nije feed (identified); odgovor je HTML, nije feed (browser)"
+    },
+    {
+     "url": "https://news.google.com/rss/search?q=site:talksport.com+when:14d&hl=en-US&gl=US&ceid=US:en",
+     "result": "HTTP 503 (feedparser)"
+    },
+    {
+     "url": "https://talksport.com/",
+     "result": "trazenje feed-a: nista pronadjeno"
+    },
+    {
+     "url": "https://talksport.com/feed",
+     "result": "odgovor je HTML, nije feed (feedparser); odgovor je HTML, nije feed (identified); odgovor je HTML, nije feed (browser)"
+    },
+    {
+     "url": "https://talksport.com/rss.xml",
+     "result": "odgovor je HTML, nije feed (feedparser); odgovor je HTML, nije feed (identified); odgovor je HTML, nije feed (browser)"
+    },
+    {
+     "url": "https://talksport.com/rss/",
+     "result": "odgovor je HTML, nije feed (feedparser); odgovor je HTML, nije feed (identified); odgovor je HTML, nije feed (browser)"
+    },
+    {
+     "url": "https://talksport.com/rss",
+     "result": "odgovor je HTML, nije feed (feedparser); odgovor je HTML, nije feed (identified); odgovor je HTML, nije feed (browser)"
+    },
+    {
+     "url": "https://talksport.com/atom.xml",
+     "result": "odgovor je HTML, nije feed (feedparser); odgovor je HTML, nije feed (identified); odgovor je HTML, nije feed (browser)"
+    },
+    {
+     "url": "https://talksport.com/index.xml",
+     "result": "odgovor je HTML, nije feed (feedparser); odgovor je HTML, nije feed (identified); odgovor je HTML, nije feed (browser)"
+    },
+    {
+     "url": "https://talksport.com/feed.xml",
+     "result": "odgovor je HTML, nije feed (feedparser); odgovor je HTML, nije feed (identified); odgovor je HTML, nije feed (browser)"
     }
    ],
    "tab": "sports"
