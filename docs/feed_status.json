@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-19T15:43:04.871969+00:00",
+ "generated_at": "2026-12-19T19:35:54.013568+00:00",
  "sources": [
   {
    "name": "BleepingComputer",
@@ -150,7 +150,7 @@
     },
     {
      "url": "https://www.scworld.com/feed/topic/threat-management",
-     "result": "OK 97 stavki (UA: feedparser)"
+     "result": "OK 96 stavki (UA: feedparser)"
     }
    ],
    "tab": "cyber"
@@ -217,15 +217,19 @@
   },
   {
    "name": "BankInfoSecurity",
-   "ok": true,
-   "items": 12,
-   "used_url": "https://www.bankinfosecurity.com/rssFeeds.php?type=main",
-   "via": "declared",
-   "ua": "identified",
+   "ok": false,
+   "items": 0,
+   "used_url": null,
+   "via": null,
+   "ua": null,
    "attempts": [
     {
      "url": "https://www.bankinfosecurity.com/rssFeeds.php?type=main",
-     "result": "OK 20 stavki (UA: identified) [pre toga: HTTP 429 (feedparser)]"
+     "result": "HTTP 429 (feedparser); TimeoutError: The read operation timed out (identified)"
+    },
+    {
+     "url": "https://www.bankinfosecurity.com/",
+     "result": "trazenje feed-a: nista pronadjeno"
     }
    ],
    "tab": "cyber"
@@ -316,7 +320,7 @@
   {
    "name": "Variety",
    "ok": true,
-   "items": 10,
+   "items": 8,
    "used_url": "https://variety.com/feed/",
    "via": "declared",
    "ua": "feedparser",
@@ -331,7 +335,7 @@
   {
    "name": "The Hollywood Reporter",
    "ok": true,
-   "items": 8,
+   "items": 7,
    "used_url": "https://www.hollywoodreporter.com/feed/",
    "via": "declared",
    "ua": "feedparser",
@@ -413,7 +417,7 @@
    "attempts": [
     {
      "url": "https://rss.onebauer.media/api/feed-aggregator?hostname=https://www.empireonline.com",
-     "result": "OK 113 stavki (UA: feedparser)"
+     "result": "OK 112 stavki (UA: feedparser)"
     }
    ],
    "tab": "entertainment"
@@ -753,14 +757,18 @@
   {
    "name": "Google DeepMind Blog",
    "ok": true,
-   "items": 12,
-   "used_url": "https://deepmind.google/blog/rss.xml",
+   "items": 2,
+   "used_url": "https://news.google.com/rss/search?q=site:deepmind.google/blog+when:14d&hl=en-US&gl=US&ceid=US:en",
    "via": "declared",
    "ua": "feedparser",
    "attempts": [
     {
      "url": "https://deepmind.google/blog/rss.xml",
-     "result": "OK 100 stavki (UA: feedparser)"
+     "result": "feed je prazan ili neprepoznat (feedparser)"
+    },
+    {
+     "url": "https://news.google.com/rss/search?q=site:deepmind.google/blog+when:14d&hl=en-US&gl=US&ceid=US:en",
+     "result": "OK 2 stavki (UA: feedparser)"
     }
    ],
    "tab": "ai"
@@ -783,7 +791,7 @@
   {
    "name": "The Batch",
    "ok": true,
-   "items": 10,
+   "items": 11,
    "used_url": "https://news.google.com/rss/search?q=site:deeplearning.ai/the-batch+when:14d&hl=en-US&gl=US&ceid=US:en",
    "via": "declared",
    "ua": "feedparser",
@@ -798,7 +806,7 @@
     },
     {
      "url": "https://news.google.com/rss/search?q=site:deeplearning.ai/the-batch+when:14d&hl=en-US&gl=US&ceid=US:en",
-     "result": "OK 10 stavki (UA: feedparser)"
+     "result": "OK 11 stavki (UA: feedparser)"
     }
    ],
    "tab": "ai"
@@ -820,19 +828,15 @@
   },
   {
    "name": "KDnuggets",
-   "ok": false,
-   "items": 0,
-   "used_url": null,
-   "via": null,
-   "ua": null,
+   "ok": true,
+   "items": 10,
+   "used_url": "https://www.kdnuggets.com/feed",
+   "via": "declared",
+   "ua": "feedparser",
    "attempts": [
     {
      "url": "https://www.kdnuggets.com/feed",
-     "result": "HTTP 403 (feedparser); HTTP 403 (identified); HTTP 403 (browser)"
-    },
-    {
-     "url": "https://www.kdnuggets.com/",
-     "result": "trazenje feed-a: HTTP 403"
+     "result": "OK 10 stavki (UA: feedparser)"
     }
    ],
    "tab": "ai"
@@ -893,7 +897,7 @@
     },
     {
      "url": "https://news.google.com/rss/search?q=site:hai.stanford.edu/news+when:14d&hl=en-US&gl=US&ceid=US:en",
-     "result": "OK 37 stavki (UA: feedparser)"
+     "result": "OK 38 stavki (UA: feedparser)"
     }
    ],
    "tab": "ai"
@@ -927,7 +931,7 @@
     },
     {
      "url": "https://news.google.com/rss/search?q=site:artificialintelligence-news.com+when:14d&hl=en-US&gl=US&ceid=US:en",
-     "result": "OK 31 stavki (UA: feedparser)"
+     "result": "OK 33 stavki (UA: feedparser)"
     }
    ],
    "tab": "ai"
@@ -1310,7 +1314,7 @@
    "attempts": [
     {
      "url": "https://feeds.bbci.co.uk/sport/rss.xml",
-     "result": "OK 48 stavki (UA: feedparser)"
+     "result": "OK 56 stavki (UA: feedparser)"
     }
    ],
    "tab": "sports"
@@ -1340,7 +1344,7 @@
    "attempts": [
     {
      "url": "https://www.theguardian.com/sport/rss",
-     "result": "OK 27 stavki (UA: feedparser)"
+     "result": "OK 25 stavki (UA: feedparser)"
     }
    ],
    "tab": "sports"
@@ -1385,7 +1389,7 @@
    "attempts": [
     {
      "url": "https://api.foxsports.com/v2/content/optimized-rss?partnerKey=MB0Wehpmuj2lUhuRhQaafhBjAJqaPU244mlTDK1i&size=30",
-     "result": "OK 21 stavki (UA: feedparser)"
+     "result": "OK 24 stavki (UA: feedparser)"
     }
    ],
    "tab": "sports"
@@ -1419,7 +1423,7 @@
     },
     {
      "url": "https://www.si.com/feed",
-     "result": "OK 80 stavki (UA: feedparser)"
+     "result": "OK 84 stavki (UA: feedparser)"
     }
    ],
    "tab": "sports"
@@ -1449,7 +1453,7 @@
    "attempts": [
     {
      "url": "https://feeds.bleacherreport.com/articles",
-     "result": "OK 667 stavki (UA: feedparser)"
+     "result": "OK 670 stavki (UA: feedparser)"
     }
    ],
    "tab": "sports"
