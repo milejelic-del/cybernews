@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-22T03:05:11.849045+00:00",
+ "generated_at": "2026-12-22T11:04:42.447228+00:00",
  "sources": [
   {
    "name": "BleepingComputer",
@@ -316,7 +316,7 @@
   {
    "name": "Variety",
    "ok": true,
-   "items": 7,
+   "items": 8,
    "used_url": "https://variety.com/feed/",
    "via": "declared",
    "ua": "feedparser",
@@ -331,7 +331,7 @@
   {
    "name": "The Hollywood Reporter",
    "ok": true,
-   "items": 6,
+   "items": 5,
    "used_url": "https://www.hollywoodreporter.com/feed/",
    "via": "declared",
    "ua": "feedparser",
@@ -893,7 +893,7 @@
     },
     {
      "url": "https://news.google.com/rss/search?q=site:hai.stanford.edu/news+when:14d&hl=en-US&gl=US&ceid=US:en",
-     "result": "OK 24 stavki (UA: feedparser)"
+     "result": "OK 23 stavki (UA: feedparser)"
     }
    ],
    "tab": "ai"
@@ -927,7 +927,7 @@
     },
     {
      "url": "https://news.google.com/rss/search?q=site:artificialintelligence-news.com+when:14d&hl=en-US&gl=US&ceid=US:en",
-     "result": "OK 33 stavki (UA: feedparser)"
+     "result": "OK 31 stavki (UA: feedparser)"
     }
    ],
    "tab": "ai"
@@ -1025,7 +1025,7 @@
   {
    "name": "NME",
    "ok": true,
-   "items": 6,
+   "items": 8,
    "used_url": "https://www.nme.com/feed",
    "via": "declared",
    "ua": "feedparser",
@@ -1310,7 +1310,7 @@
    "attempts": [
     {
      "url": "https://feeds.bbci.co.uk/sport/rss.xml",
-     "result": "OK 68 stavki (UA: feedparser)"
+     "result": "OK 64 stavki (UA: feedparser)"
     }
    ],
    "tab": "sports"
@@ -1340,7 +1340,7 @@
    "attempts": [
     {
      "url": "https://www.theguardian.com/sport/rss",
-     "result": "OK 23 stavki (UA: feedparser)"
+     "result": "OK 27 stavki (UA: feedparser)"
     }
    ],
    "tab": "sports"
@@ -1419,7 +1419,7 @@
     },
     {
      "url": "https://www.si.com/feed",
-     "result": "OK 90 stavki (UA: feedparser)"
+     "result": "OK 87 stavki (UA: feedparser)"
     }
    ],
    "tab": "sports"
@@ -1449,7 +1449,7 @@
    "attempts": [
     {
      "url": "https://feeds.bleacherreport.com/articles",
-     "result": "OK 669 stavki (UA: feedparser)"
+     "result": "OK 664 stavki (UA: feedparser)"
     }
    ],
    "tab": "sports"
