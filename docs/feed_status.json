@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-22T11:04:42.447228+00:00",
+ "generated_at": "2026-12-22T18:52:40.659688+00:00",
  "sources": [
   {
    "name": "BleepingComputer",
@@ -150,7 +150,7 @@
     },
     {
      "url": "https://www.scworld.com/feed/topic/threat-management",
-     "result": "OK 81 stavki (UA: feedparser)"
+     "result": "OK 87 stavki (UA: feedparser)"
     }
    ],
    "tab": "cyber"
@@ -316,7 +316,7 @@
   {
    "name": "Variety",
    "ok": true,
-   "items": 8,
+   "items": 7,
    "used_url": "https://variety.com/feed/",
    "via": "declared",
    "ua": "feedparser",
@@ -331,7 +331,7 @@
   {
    "name": "The Hollywood Reporter",
    "ok": true,
-   "items": 5,
+   "items": 3,
    "used_url": "https://www.hollywoodreporter.com/feed/",
    "via": "declared",
    "ua": "feedparser",
@@ -413,7 +413,7 @@
    "attempts": [
     {
      "url": "https://rss.onebauer.media/api/feed-aggregator?hostname=https://www.empireonline.com",
-     "result": "OK 114 stavki (UA: feedparser)"
+     "result": "OK 116 stavki (UA: feedparser)"
     }
    ],
    "tab": "entertainment"
@@ -466,7 +466,7 @@
   {
    "name": "Den of Geek",
    "ok": true,
-   "items": 7,
+   "items": 5,
    "used_url": "https://www.denofgeek.com/feed/",
    "via": "declared",
    "ua": "feedparser",
@@ -730,7 +730,7 @@
    "attempts": [
     {
      "url": "https://openai.com/news/rss.xml",
-     "result": "OK 1487 stavki (UA: feedparser)"
+     "result": "OK 1488 stavki (UA: feedparser)"
     }
    ],
    "tab": "ai"
@@ -753,7 +753,7 @@
   {
    "name": "Google DeepMind Blog",
    "ok": true,
-   "items": 2,
+   "items": 3,
    "used_url": "https://news.google.com/rss/search?q=site:deepmind.google/blog+when:14d&hl=en-US&gl=US&ceid=US:en",
    "via": "declared",
    "ua": "feedparser",
@@ -764,7 +764,7 @@
     },
     {
      "url": "https://news.google.com/rss/search?q=site:deepmind.google/blog+when:14d&hl=en-US&gl=US&ceid=US:en",
-     "result": "OK 2 stavki (UA: feedparser)"
+     "result": "OK 3 stavki (UA: feedparser)"
     }
    ],
    "tab": "ai"
@@ -893,7 +893,7 @@
     },
     {
      "url": "https://news.google.com/rss/search?q=site:hai.stanford.edu/news+when:14d&hl=en-US&gl=US&ceid=US:en",
-     "result": "OK 23 stavki (UA: feedparser)"
+     "result": "OK 24 stavki (UA: feedparser)"
     }
    ],
    "tab": "ai"
@@ -927,7 +927,7 @@
     },
     {
      "url": "https://news.google.com/rss/search?q=site:artificialintelligence-news.com+when:14d&hl=en-US&gl=US&ceid=US:en",
-     "result": "OK 31 stavki (UA: feedparser)"
+     "result": "OK 32 stavki (UA: feedparser)"
     }
    ],
    "tab": "ai"
@@ -1025,7 +1025,7 @@
   {
    "name": "NME",
    "ok": true,
-   "items": 8,
+   "items": 7,
    "used_url": "https://www.nme.com/feed",
    "via": "declared",
    "ua": "feedparser",
@@ -1055,7 +1055,7 @@
   {
    "name": "Consequence",
    "ok": true,
-   "items": 12,
+   "items": 9,
    "used_url": "https://consequence.net/feed/",
    "via": "declared",
    "ua": "feedparser",
@@ -1310,7 +1310,7 @@
    "attempts": [
     {
      "url": "https://feeds.bbci.co.uk/sport/rss.xml",
-     "result": "OK 64 stavki (UA: feedparser)"
+     "result": "OK 61 stavki (UA: feedparser)"
     }
    ],
    "tab": "sports"
@@ -1340,7 +1340,7 @@
    "attempts": [
     {
      "url": "https://www.theguardian.com/sport/rss",
-     "result": "OK 27 stavki (UA: feedparser)"
+     "result": "OK 21 stavki (UA: feedparser)"
     }
    ],
    "tab": "sports"
@@ -1385,7 +1385,7 @@
    "attempts": [
     {
      "url": "https://api.foxsports.com/v2/content/optimized-rss?partnerKey=MB0Wehpmuj2lUhuRhQaafhBjAJqaPU244mlTDK1i&size=30",
-     "result": "OK 24 stavki (UA: feedparser)"
+     "result": "OK 29 stavki (UA: feedparser)"
     }
    ],
    "tab": "sports"
@@ -1419,7 +1419,7 @@
     },
     {
      "url": "https://www.si.com/feed",
-     "result": "OK 87 stavki (UA: feedparser)"
+     "result": "OK 89 stavki (UA: feedparser)"
     }
    ],
    "tab": "sports"
@@ -1434,7 +1434,7 @@
    "attempts": [
     {
      "url": "https://www.marca.com/en/rss/googlenews/portada.xml",
-     "result": "OK 35 stavki (UA: feedparser)"
+     "result": "OK 36 stavki (UA: feedparser)"
     }
    ],
    "tab": "sports"
@@ -1449,7 +1449,7 @@
    "attempts": [
     {
      "url": "https://feeds.bleacherreport.com/articles",
-     "result": "OK 664 stavki (UA: feedparser)"
+     "result": "OK 658 stavki (UA: feedparser)"
     }
    ],
    "tab": "sports"
