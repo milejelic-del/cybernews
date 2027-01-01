@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-01T00:03:32.027886+00:00",
+ "generated_at": "2027-01-01T07:55:14.132182+00:00",
  "sources": [
   {
    "name": "BleepingComputer",
@@ -331,7 +331,7 @@
   {
    "name": "The Hollywood Reporter",
    "ok": true,
-   "items": 6,
+   "items": 5,
    "used_url": "https://www.hollywoodreporter.com/feed/",
    "via": "declared",
    "ua": "feedparser",
@@ -555,19 +555,15 @@
   },
   {
    "name": "The A.V. Club",
-   "ok": false,
-   "items": 0,
-   "used_url": "https://www.avclub.com/feed/rss",
+   "ok": true,
+   "items": 12,
+   "used_url": "https://www.avclub.com/rss",
    "via": "declared",
    "ua": "feedparser",
    "attempts": [
     {
      "url": "https://www.avclub.com/rss",
-     "result": "HTTP 500 (feedparser)"
-    },
-    {
-     "url": "https://www.avclub.com/feed/rss",
-     "result": "OK 1 stavki (UA: feedparser)"
+     "result": "OK 36 stavki (UA: feedparser)"
     }
    ],
    "tab": "entertainment"
@@ -893,7 +889,7 @@
     },
     {
      "url": "https://news.google.com/rss/search?q=site:hai.stanford.edu/news+when:14d&hl=en-US&gl=US&ceid=US:en",
-     "result": "OK 16 stavki (UA: feedparser)"
+     "result": "OK 14 stavki (UA: feedparser)"
     }
    ],
    "tab": "ai"
@@ -916,7 +912,7 @@
   {
    "name": "Artificial Intelligence News",
    "ok": true,
-   "items": 10,
+   "items": 9,
    "used_url": "https://news.google.com/rss/search?q=site:artificialintelligence-news.com+when:14d&hl=en-US&gl=US&ceid=US:en",
    "via": "declared",
    "ua": "feedparser",
@@ -927,7 +923,7 @@
     },
     {
      "url": "https://news.google.com/rss/search?q=site:artificialintelligence-news.com+when:14d&hl=en-US&gl=US&ceid=US:en",
-     "result": "OK 10 stavki (UA: feedparser)"
+     "result": "OK 9 stavki (UA: feedparser)"
     }
    ],
    "tab": "ai"
@@ -1025,7 +1021,7 @@
   {
    "name": "NME",
    "ok": true,
-   "items": 8,
+   "items": 6,
    "used_url": "https://www.nme.com/feed",
    "via": "declared",
    "ua": "feedparser",
@@ -1310,7 +1306,7 @@
    "attempts": [
     {
      "url": "https://feeds.bbci.co.uk/sport/rss.xml",
-     "result": "OK 76 stavki (UA: feedparser)"
+     "result": "OK 68 stavki (UA: feedparser)"
     }
    ],
    "tab": "sports"
@@ -1340,7 +1336,7 @@
    "attempts": [
     {
      "url": "https://www.theguardian.com/sport/rss",
-     "result": "OK 25 stavki (UA: feedparser)"
+     "result": "OK 26 stavki (UA: feedparser)"
     }
    ],
    "tab": "sports"
@@ -1385,7 +1381,7 @@
    "attempts": [
     {
      "url": "https://api.foxsports.com/v2/content/optimized-rss?partnerKey=MB0Wehpmuj2lUhuRhQaafhBjAJqaPU244mlTDK1i&size=30",
-     "result": "OK 21 stavki (UA: feedparser)"
+     "result": "OK 18 stavki (UA: feedparser)"
     }
    ],
    "tab": "sports"
@@ -1419,7 +1415,7 @@
     },
     {
      "url": "https://www.si.com/feed",
-     "result": "OK 82 stavki (UA: feedparser)"
+     "result": "OK 90 stavki (UA: feedparser)"
     }
    ],
    "tab": "sports"
@@ -1449,7 +1445,7 @@
    "attempts": [
     {
      "url": "https://feeds.bleacherreport.com/articles",
-     "result": "OK 633 stavki (UA: feedparser)"
+     "result": "OK 632 stavki (UA: feedparser)"
     }
    ],
    "tab": "sports"
